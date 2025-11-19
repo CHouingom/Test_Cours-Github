@@ -16,7 +16,7 @@ public class Robot
     public Robot()
     {
         // initialisation des variables d'instance
-        x = 0;
+        x = 1;
     }
 
     /**
